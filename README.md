@@ -94,4 +94,100 @@ RoamWise provides a walking-focused exploration platform where users can:
 
 ## 🏗️ How It Works
 
-1. The user selects a starting point
+1. The user selects a starting point and destination.
+2. RoamWise retrieves route information through OSRM.
+3. Curated nearby places are evaluated using interests, route proximity, time of day, and estimated stop duration.
+4. The planner builds an itinerary that considers the user's available time.
+5. The user can modify, save, and follow the walking plan.
+6. Completed walks contribute to the user's local Walk Passport.
+
+## 📍 Data and Accuracy
+
+RoamWise currently uses curated Bengaluru place and landmark datasets.
+
+- Place information is maintained locally in the project.
+- OSRM provides route information when available.
+- If routing fails, the application displays a clearly labelled rough estimate rather than presenting an invented route as real.
+- Suggested visit durations and detours are estimates.
+- Opening hours, live prices, accessibility information, and dietary details are not verified.
+
+## 🔐 Privacy and Data Storage
+
+RoamWise follows a local-first approach.
+
+- Saved trips, favourites, progress, journal notes, and reviews are stored in the current browser.
+- User data does not automatically synchronize across devices.
+- Location tracking is optional and requires browser permission.
+- No backend or external account service is currently configured.
+
+## ⚠️ Current Limitations
+
+- The curated location dataset covers selected Bengaluru areas rather than the entire city.
+- Route and visit-duration estimates may differ from actual conditions.
+- Weather-aware planning and live venue information are not currently integrated.
+- Accessibility information is not verified.
+- Saved data is browser-specific and is not synchronized between devices.
+- Background and spoken navigation are not supported.
+
+These limitations are documented to distinguish implemented functionality from potential future improvements.
+
+## 🚀 Run Locally
+
+### Prerequisites
+
+- Node.js 20.19+ or 22.12+
+- npm
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/tanmayast9/RoamWise.git
+
+# Navigate into the project
+cd RoamWise
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+### Validation
+
+```bash
+# Run lint checks
+npm run lint
+
+# Run tests
+npm test
+
+# Create production build
+npm run build
+```
+
+## 🌱 Future Improvements
+
+Potential areas for further development include:
+
+- Expanding the curated location database.
+- Integrating verified opening hours and venue information.
+- Adding weather-aware walking recommendations.
+- Improving accessibility information.
+- Supporting synchronization across devices.
+- Adding multilingual support.
+
+## 👩‍💻 Project
+
+**RoamWise** was developed as a project focused on improving how people discover and explore local places through a more organized walking experience.
+
+**Developer:** [Tanmaya Tilavalli](https://github.com/tanmayast9)
+
+**Repository:** https://github.com/tanmayast9/RoamWise
+
+**Live Application:** https://roam-wise-kappa.vercel.app/
+
+---
+
+*Explore more. Plan better. Make every walk count.*
